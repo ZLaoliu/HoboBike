@@ -1,0 +1,21 @@
+# .NET build artifacts
+bin/
+obj/
+dist/
+*.user
+*.suo
+*.cache
+*.pdb
+*.nupkg
+
+# Packaged release archives
+*.zip
+*.7z
+
+# IDE / OS junk
+.vs/
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+*.log
